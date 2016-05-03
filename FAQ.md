@@ -30,7 +30,7 @@ Documentation, as well as troubleshooting guidance can be found on the [AADConne
 
 ##### What version of AADConnect can I use AADConnectConfigDocumenter with?
 
-AADConnectConfigDocumenter can be used with AADConnect - 1.0 and above.
+AADConnectConfigDocumenter can be used with AADConnect - 1.0 and above, AADSync 1.0 and above.  It does not work with DirSync configurations.
 
 ##### Can I use AADConnectConfigDocumenter on FIM and MIM configuration exports?
 
