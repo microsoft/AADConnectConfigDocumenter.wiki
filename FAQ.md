@@ -1,17 +1,11 @@
 #### General
 * [What is AADConnectConfigDocumenter?](#what-is-aadconnectconfigdocumenter)
 * [How is AADConnectConfigDocumenter licensed?](#how-is-aadconnectconfigdocumenter-licensed)
-* [How is AADConnectConfigDocumenter supported?](#how-is-aadconnectconfigdocumenter-supported)
 
 #### Usage
 * [Where is technical documentation for AADConnectConfigDocumenter?](#where-is-technical-documentation-for-aadconnectconfigdocumenter)
 * [What version of AADConnect can I use AADConnectConfigDocumenter with?](#what-version-of-aadconnect-can-i-use-aadconnectconfigdocumenter-with)
 * [Can I use AADConnectConfigDocumenter on FIM and MIM configuration exports?](#can-i-use-aadconnectconfigdocumenter-on-fim-and-mim-configuration-exports)
-
-#### Deployment
-
-
-
 
 #### Project
 * [How do I report AADConnectConfigDocumenter bugs or feature requests?](#how-do-i-report-aadconnectconfigdocumenter-bugs-or-feature-requests)
@@ -41,13 +35,6 @@ AADConnectConfigDocumenter can be used with AADConnect - 1.0 and above.
 ##### Can I use AADConnectConfigDocumenter on FIM and MIM configuration exports?
 
 No, AADConnectConfigDocumenter is for reporting on AADConnect installations.
-
-
-***
-
-### Deployment
-
-
 
 
 ***
