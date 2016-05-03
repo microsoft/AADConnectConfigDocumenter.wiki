@@ -1,1 +1,1 @@
-[https://aka.ms/aadconnectconfigdocumenter](https://aka.ms/aadconnectconfigdocumenter)
+[https://aka.ms/aadConnectConfigDocumenter shortlink](https://aka.ms/aadconnectconfigdocumenter)
