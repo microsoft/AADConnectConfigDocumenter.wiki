@@ -1,7 +1,7 @@
 #### General
 * [What is AADConnectConfigDocumenter?](#what-is-aadconnectconfigdocumenter)
 * [How is AADConnectConfigDocumenter licensed?](#how-is-aadconnectconfigdocumenter-licensed)
-* [What AADConnect features can be reported on?](#what-aadconnectconfigdocumenter-features-can-be-reported-on)
+* [What AADConnect features can be reported on?](#what-aadconnect-features-can-be-reported-on)
 
 #### Usage
 * [Where is technical documentation for AADConnectConfigDocumenter?](#where-is-technical-documentation-for-aadconnectconfigdocumenter)
