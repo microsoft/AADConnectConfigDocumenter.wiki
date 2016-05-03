@@ -8,8 +8,6 @@
 * [What version of AADConnect can I use AADConnectConfigDocumenter with?](#what-version-of-aadconnect-can-i-use-aadconnectconfigdocumenter-with)
 * [Can I use AADConnectConfigDocumenter on FIM and MIM configuration exports?](#can-i-use-aadconnectconfigdocumenter-on-fim-and-mim-configuration-exports)
 
-Can I use AADConnectConfigDocumenter on FIM and MIM configuration exports?
-
 #### Deployment
 
 
