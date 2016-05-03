@@ -1,0 +1,1 @@
+[Short Link to AADConnectConfigDocumenter Github Repo](https://aka.ms/aadconnectconfigdocumenter)
