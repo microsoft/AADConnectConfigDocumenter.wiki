@@ -1,6 +1,7 @@
 #### General
 * [What is AADConnectConfigDocumenter?](#what-is-aadconnectconfigdocumenter)
 * [How is AADConnectConfigDocumenter licensed?](#how-is-aadconnectconfigdocumenter-licensed)
+* [What AADConnect features can be reported on?](#what-aadconnectconfigdocumenter-features-can-be-reported-on)
 
 #### Usage
 * [Where is technical documentation for AADConnectConfigDocumenter?](#where-is-technical-documentation-for-aadconnectconfigdocumenter)
@@ -35,6 +36,9 @@ AADConnectConfigDocumenter can be used with AADConnect - 1.0 and above.
 
 No, AADConnectConfigDocumenter is for reporting on AADConnect installations.
 
+##### What AADConnect features can be reported on?
+
+AADConnectConfigDocumenter can currently report on the Sync feature.
 
 ***
 
