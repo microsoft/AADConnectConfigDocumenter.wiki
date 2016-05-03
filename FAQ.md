@@ -9,7 +9,6 @@
 
 #### Project
 * [How do I report AADConnectConfigDocumenter bugs or feature requests?](#how-do-i-report-aadconnectconfigdocumenter-bugs-or-feature-requests)
-* [How can I contribute code or wiki entries to AADConnectConfigDocumenter?](#how-can-i-contribute-code-or-wiki-entries-to-aadconnectconfigdocumenter)
 
 ***
 
