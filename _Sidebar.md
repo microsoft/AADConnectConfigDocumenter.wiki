@@ -1,4 +1,4 @@
-# AADConnectConfigDocumenter Docs
+# AAD Connect Documenter
 * [Home][Home]
 * [Related Projects][RelatedProjects]
 * [Sample Report][SampleReport]
