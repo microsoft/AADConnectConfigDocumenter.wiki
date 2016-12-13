@@ -8,6 +8,12 @@ The goal of this project is to:
 * To build confidence in getting things right when making changes to the default configuration!!
 * To know what was changed when you applied a new build / configuration of Azure AD Connect or added/udpated custom sync rules!!!
 
+The current capabilities of the tool include:
+
+* Documentation of the complete configuration of Azure AD Connect sync.
+* Documentation of any changes in the configuration of two Azure AD Connect sync servers or changes from a given configuration baseline.
+* **!!NEW!!** Generation of the PowerShell deployment script to migrate the sync rule differences or customisations from one server to another.
+
 Prerequisites:
 
 1. .NET Framework 4.5 to be able to run the tool
