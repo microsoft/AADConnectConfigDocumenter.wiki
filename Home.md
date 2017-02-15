@@ -41,4 +41,6 @@ How to use the tool:
 	* If you don't have a baseline / production config, specify the same path as the "Pilot" config.
 * Run the updated batch file. Upon successful execution, the generated report will be found in the Documenter "Report" folder. 
 
+**!!Note!!** If the names of the connectors does not exactly match between the supplied "Pilot"  and "Production" configuration files, then before running the batch file, "prep" the exported config files by manually editing the xml files located in the "Connectors" folder so that the name of the connector(s) match. The name of the connector is located inside the "name" element at the start of the content.
+
 Please visit the [FAQ](https://github.com/Microsoft/AADConnectConfigDocumenter/wiki/FAQ) for answers to common questions
