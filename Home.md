@@ -14,6 +14,8 @@ The current capabilities of the tool include:
 * Documentation of any changes in the configuration of two Azure AD Connect sync servers or changes from a given configuration baseline.
 * **!!NEW!!** _**Generation of the PowerShell deployment script to migrate the sync rule differences or customisations from one server to another.**_
 
+![Sample Report](https://github.com/Microsoft/AADConnectConfigDocumenter/wiki/Sample-Report-ToC-Contoso-Header.jpg)
+
 Prerequisites:
 
 1. .NET Framework 4.5 to be able to run the tool
