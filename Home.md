@@ -28,7 +28,7 @@ Prerequisites:
 	* This will extract the Documenter application binaries along with the sample data files for "Contoso".
 	* Make sure that the tool runs by double-clicking on the cmd file AzureADConnectSyncDocumenter.cmd.
 	* Upon successful execution, the generated report for "Contoso" will be found in the Documenter "Report" folder.
-2. Export the Server Configuration of your Azure AD Connect sync server ("AADC-SERVER01") by running Get-ADSyncServerConfiguration cmdlet defined in ADSync module shipped with Azure AD Connect as in the example below.
+2. Export the Server Configuration of your Azure AD Connect sync server (named "AADC-SERVER01" in the example below) by running Get-ADSyncServerConfiguration cmdlet defined in ADSync module shipped with Azure AD Connect as in the example below.
 
 ```PowerShell
 
@@ -51,13 +51,13 @@ Prerequisites:
 	* This will extract the Documenter application binaries along with the sample data files for "Contoso".
 	* Make sure that the tool runs by double-clicking on the cmd file AzureADConnectSyncDocumenter.cmd.
 	* Upon successful execution, the generated report for "Contoso" will be found in the Documenter "Report" folder.
-2. Export the Server Configuration of your old and new Azure AD Connect sync server ("AADC-SERVER-OLD-06JUN2022" and "AADC-SERVER-NEW-06JUN2022") by running Get-ADSyncServerConfiguration cmdlet defined in ADSync module shipped with Azure AD Connect as in the example below.
+2. Export the Server Configuration of your old and new Azure AD Connect sync server (named "AADC-SERVER-OLD" and "AADC-SERVER-NEW" respectively in the example below) by running Get-ADSyncServerConfiguration cmdlet defined in ADSync module shipped with Azure AD Connect as in the example below.
 
 ```PowerShell
 
 	Import-Module ADSync
-	Get-ADSyncServerConfiguration -Path "C:\Temp\AADC-SERVER-OLD-06JUN2022" # run this on old server
-	Get-ADSyncServerConfiguration -Path "C:\Temp\AADC-SERVER-NEW-06JUN2022" # run this on new server
+	Get-ADSyncServerConfiguration -Path "C:\Temp\AADC-SERVER-OLD-06JUN2022" # run this on the old server
+	Get-ADSyncServerConfiguration -Path "C:\Temp\AADC-SERVER-NEW-06JUN2022" # run this on the new server
 
 ```
 
@@ -75,7 +75,7 @@ Prerequisites:
 	* This will extract the Documenter application binaries along with the sample data files for "Contoso".
 	* Make sure that the tool runs by double-clicking on the cmd file AzureADConnectSyncDocumenter.cmd.
 	* Upon successful execution, the generated report for "Contoso" will be found in the Documenter "Report" folder.
-2. Export the Server Configuration of your Azure AD Connect sync server before and after upgrade ("AADC-SERVER01-BEFORE-06JUN2022" and "AADC-SERVER01-AFTER-06JUN2022") by running Get-ADSyncServerConfiguration cmdlet defined in ADSync module shipped with Azure AD Connect as in the example below.
+2. Export the Server Configuration of your Azure AD Connect sync server (named "AADC-SERVER01" in the example below) before and after upgrade by running Get-ADSyncServerConfiguration cmdlet defined in ADSync module shipped with Azure AD Connect as in the example below.
 
 ```PowerShell
 
@@ -100,7 +100,7 @@ Prerequisites:
 	* This will extract the Documenter application binaries along with the sample data files for "Contoso".
 	* Make sure that the tool runs by double-clicking on the cmd file AzureADConnectSyncDocumenter.cmd.
 	* Upon successful execution, the generated report for "Contoso" will be found in the Documenter "Report" folder.
-2. Export the Server Configuration of your Azure AD Connect sync server before and after upgrade ("AADC-SERVER-DEV-06JUN2022" and "AADC-SERVER-PROD-06JUN2022") by running Get-ADSyncServerConfiguration cmdlet defined in ADSync module shipped with Azure AD Connect as in the example below.
+2. Export the Server Configuration of your DEV and PROD Azure AD Connect sync server (named "AADC-SERVER-DEV" and "AADC-SERVER-PROD" respectively in the example below) by running Get-ADSyncServerConfiguration cmdlet defined in ADSync module shipped with Azure AD Connect as in the example below.
 
 ```PowerShell
 
@@ -111,7 +111,7 @@ Prerequisites:
 
 3. Copy the configuration export files folder produced in the previous step ("AADC-SERVER-DEV-06JUN2022" and "AADC-SERVER-PROD-06JUN2022") to the "Data" directory of the Documenter tool.
 
-4. **!!NOTE!!** _**If the names of the connector(s) do(es) not exactly match between the supplied "Pilot"  and "Production" configuration files, then before running the tool, "prep" the exported config files by manually editing the xml files located in the "Connectors" folder so that the name of the connector(s) match. The name of the connector is located inside the "name" element at the start of the content.**_
+4. **!!NOTE!!** _**If the names of the connector(s) do(es) not exactly match between the supplied "DEV" and "PROD" configuration files, then before running the tool, "prep" the exported config files by manually editing the xml files located in the "Connectors" folder so that the name of the connector(s) match. The name of the connector is located inside the "name" element at the start of the content.**_
 
 5. Open a command prompt and change directory to AzureADConnectSyncDocumenter which should have AzureADConnectSyncDocumenterCmd.exe executable of the tool. Run the tool as follows to generate the report
 ```PowerShell
